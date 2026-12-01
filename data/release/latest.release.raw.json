@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 79395653,
       "digest": "sha256:047b19b0780c3aadf8a1bef8c1799948f2f8a51b67778e8915b673e160aeb7b0",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-11-29T17:21:45Z",
       "updated_at": "2026-11-29T17:21:48Z",
       "browser_download_url": "https://github.com/gptme/gptme/releases/download/v0.38.0/gptme-0.38.0-1.x86_64.rpm"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 436,
       "digest": "sha256:d470b39cb804223eacd77d838593c13015b7e9570e31382c0d0c05de7deb7fe3",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-29T17:21:48Z",
       "updated_at": "2026-11-29T17:21:49Z",
       "browser_download_url": "https://github.com/gptme/gptme/releases/download/v0.38.0/gptme-0.38.0-1.x86_64.rpm.sig"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 4574568,
       "digest": "sha256:db6d7e25969dba756579db14ba8da5854d80a4429eb010f69d9ff3734c6a7da2",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-11-29T17:08:05Z",
       "updated_at": "2026-11-29T17:08:05Z",
       "browser_download_url": "https://github.com/gptme/gptme/releases/download/v0.38.0/gptme-0.38.0.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 71270247,
       "digest": "sha256:22300f2da816869578502869e4d183d3da5b97d06a0b32f0f7ae89ee8ad8fa4f",
-      "download_count": 4,
+      "download_count": 8,
       "created_at": "2026-11-29T17:10:50Z",
       "updated_at": "2026-11-29T17:10:52Z",
       "browser_download_url": "https://github.com/gptme/gptme/releases/download/v0.38.0/gptme-server-bin-0.38.0-linux-x64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 59646833,
       "digest": "sha256:f790ccf343b89d758106953e77b393f0ec1b29ae1d5c2afdefe2fc394e879bcb",
-      "download_count": 2,
+      "download_count": 4,
       "created_at": "2026-11-29T17:11:38Z",
       "updated_at": "2026-11-29T17:11:41Z",
       "browser_download_url": "https://github.com/gptme/gptme/releases/download/v0.38.0/gptme-server-bin-0.38.0-macos-arm64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 66857948,
       "digest": "sha256:56fdb804fbbca91f4b382e066b910d2f8338133f26ce2597694fa01f9601ba3b",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-11-29T17:24:54Z",
       "updated_at": "2026-11-29T17:24:56Z",
       "browser_download_url": "https://github.com/gptme/gptme/releases/download/v0.38.0/gptme_0.38.0_aarch64.app.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 424,
       "digest": "sha256:f3df44558203ab6511d315305106ab582224d78b4737c4af7cdc1d065c0484a8",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-29T17:24:57Z",
       "updated_at": "2026-11-29T17:24:57Z",
       "browser_download_url": "https://github.com/gptme/gptme/releases/download/v0.38.0/gptme_0.38.0_aarch64.app.tar.gz.sig"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 68284131,
       "digest": "sha256:1a3899c3bda91596467ad8405766c656ee09a67fbb95f528ee5d060ca7ae200e",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-11-29T17:24:50Z",
       "updated_at": "2026-11-29T17:24:53Z",
       "browser_download_url": "https://github.com/gptme/gptme/releases/download/v0.38.0/gptme_0.38.0_aarch64.dmg"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 157448696,
       "digest": "sha256:e4900fcd071c02496c0d8db5c30218cb9743071a9c98f90c0a7c2fbd9e0fa013",
-      "download_count": 7,
+      "download_count": 11,
       "created_at": "2026-11-29T17:21:49Z",
       "updated_at": "2026-11-29T17:21:56Z",
       "browser_download_url": "https://github.com/gptme/gptme/releases/download/v0.38.0/gptme_0.38.0_amd64.AppImage"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 436,
       "digest": "sha256:e4e2664f0337611b4abe0987fd224ad3b6208c6176ace6026f8b0ca893fbb115",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-11-29T17:21:57Z",
       "updated_at": "2026-11-29T17:21:57Z",
       "browser_download_url": "https://github.com/gptme/gptme/releases/download/v0.38.0/gptme_0.38.0_amd64.AppImage.sig"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 79389376,
       "digest": "sha256:14b2289cb834fb19badb49359e1883aed1e75871b7f6076dfaf79787ac17f9fa",
-      "download_count": 1,
+      "download_count": 3,
       "created_at": "2026-11-29T17:21:40Z",
       "updated_at": "2026-11-29T17:21:43Z",
       "browser_download_url": "https://github.com/gptme/gptme/releases/download/v0.38.0/gptme_0.38.0_amd64.deb"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 432,
       "digest": "sha256:03730849aadba83322c22c7150c67587ed08ce400a65358b91575a20681d98d3",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-29T17:21:44Z",
       "updated_at": "2026-11-29T17:21:44Z",
       "browser_download_url": "https://github.com/gptme/gptme/releases/download/v0.38.0/gptme_0.38.0_amd64.deb.sig"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 22315047,
       "digest": "sha256:12eb39ecad06b19389c7cc5e6d7541ec3decc3cc01e265d3be6aa09335aacc80",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-29T17:27:02Z",
       "updated_at": "2026-11-29T17:27:03Z",
       "browser_download_url": "https://github.com/gptme/gptme/releases/download/v0.38.0/gptme_0.38.0_universal.aab"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 50930619,
       "digest": "sha256:0eb6fdefc6cab8764812fc0cecd109c28025b21fd0aebee839ee34dc9c74cb9f",
-      "download_count": 19,
+      "download_count": 33,
       "created_at": "2026-11-29T17:26:59Z",
       "updated_at": "2026-11-29T17:27:01Z",
       "browser_download_url": "https://github.com/gptme/gptme/releases/download/v0.38.0/gptme_0.38.0_universal.apk"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 65720992,
       "digest": "sha256:94646935e25f9398c6cfc1024bd2bdf8a206ea0bdf37f57cf15695467674873f",
-      "download_count": 2,
+      "download_count": 21,
       "created_at": "2026-11-29T17:26:01Z",
       "updated_at": "2026-11-29T17:26:04Z",
       "browser_download_url": "https://github.com/gptme/gptme/releases/download/v0.38.0/gptme_0.38.0_x64-setup.exe"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 436,
       "digest": "sha256:22cec0201e4a3b8555a0093dcbba9976ea674b18fa142c0c3af6144f79e54a58",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-11-29T17:26:04Z",
       "updated_at": "2026-11-29T17:26:05Z",
       "browser_download_url": "https://github.com/gptme/gptme/releases/download/v0.38.0/gptme_0.38.0_x64-setup.exe.sig"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 2242,
       "digest": "sha256:b27f7185165342ac53915fa70e0d0549a4fafb1c8d3a864fe4d6e4479db6f9d7",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-11-29T17:08:06Z",
       "updated_at": "2026-11-29T17:08:06Z",
       "browser_download_url": "https://github.com/gptme/gptme/releases/download/v0.38.0/gptme_acp-0.38.0.tar.gz"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 4669,
       "digest": "sha256:521c3f8c53191b3c5a1d3f94a87d34c030301c047f6ac220d84ee23e430c4c0a",
-      "download_count": 21,
+      "download_count": 41,
       "created_at": "2026-11-29T17:26:06Z",
       "updated_at": "2026-11-29T17:26:07Z",
       "browser_download_url": "https://github.com/gptme/gptme/releases/download/v0.38.0/latest.json"
