@@ -14,15 +14,15 @@ x install gptme
 
 ## Code insight
 
-Total: **637,395** lines of code across **1847** files in the top 5 languages.
+Total: **642,337** lines of code across **1856** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 513,354 | 30,408 | 92,856 | 1278 |
-| Tsx | 52,220 | 2,545 | 5,017 | 221 |
-| TypeScript | 28,516 | 3,979 | 3,368 | 201 |
-| Json | 22,048 | 0 | 5 | 29 |
-| ReStructuredText | 12,342 | 0 | 4,686 | 118 |
+| Python | 518,235 | 30,842 | 93,610 | 1285 |
+| Tsx | 52,445 | 2,569 | 5,046 | 223 |
+| TypeScript | 28,619 | 3,992 | 3,387 | 201 |
+| Json | 21,778 | 0 | 5 | 29 |
+| ReStructuredText | 12,364 | 0 | 4,692 | 118 |
 
 ## Source
 
@@ -32,53 +32,53 @@ Total: **637,395** lines of code across **1847** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.38.1.dev20261201` (2026-11-29)
-- **Last commit**: 2026-12-01
+- **Latest**: `v0.39.0` (2026-12-02)
+- **Last commit**: 2026-12-02
 - **Assets in release**: 20
 
 ## Popularity
 
-- **Stars**: 4,498 · **Forks**: 492 · **Open issues**: 941 · **Contributors**: 76
+- **Stars**: 4,501 · **Forks**: 495 · **Open issues**: 959 · **Contributors**: 78
 
 ## Totals (cumulative)
 
-- **Releases**: 149 · **Merged PRs**: 4003 · **Open PRs**: 42 · **Closed issues**: 887 · **Open issues**: 54 · **Commits**: 5705
+- **Releases**: 150 · **Merged PRs**: 4042 · **Open PRs**: 45 · **Closed issues**: 895 · **Open issues**: 64 · **Commits**: 5744
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 11 | 485 | 42 | 103 | 53 | 481 |
-| last60d | 2026-10-02 | 18 | 918 | 42 | 219 | 54 | 912 |
-| 90d | 2026-09-02 | 27 | 1280 | 42 | 259 | 54 | 1285 |
-| last180d | 2026-06-04 | 51 | 2052 | 42 | 362 | 54 | 2034 |
-| 360d | 2025-12-06 | 84 | 3506 | 42 | 601 | 54 | 3581 |
-| last720d | 2024-12-11 | 93 | 3870 | 42 | 748 | 54 | 4676 |
+| 30d | 2026-11-02 | 12 | 514 | 45 | 103 | 63 | 520 |
+| last60d | 2026-10-03 | 19 | 949 | 45 | 227 | 64 | 951 |
+| 90d | 2026-09-03 | 28 | 1315 | 45 | 266 | 64 | 1324 |
+| last180d | 2026-06-05 | 51 | 2083 | 45 | 370 | 64 | 2073 |
+| 360d | 2025-12-07 | 85 | 3544 | 45 | 608 | 64 | 3620 |
+| last720d | 2024-12-12 | 94 | 3908 | 45 | 751 | 64 | 4708 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [gptme-0.38.0-1.x86_64.rpm](https://github.com/gptme/gptme/releases/download/v0.38.0/gptme-0.38.0-1.x86_64.rpm) | 75.7 MiB | `runtime/rpm/x86_64` |
-| [gptme-0.38.0-1.x86_64.rpm.sig](https://github.com/gptme/gptme/releases/download/v0.38.0/gptme-0.38.0-1.x86_64.rpm.sig) | 436 B | `other` |
-| [gptme-0.38.0-py3-none-any.whl](https://github.com/gptme/gptme/releases/download/v0.38.0/gptme-0.38.0-py3-none-any.whl) | 4.7 MiB | `other` |
-| [gptme-0.38.0.tar.gz](https://github.com/gptme/gptme/releases/download/v0.38.0/gptme-0.38.0.tar.gz) | 4.4 MiB | `native/unknown` |
-| [gptme-server-bin-0.38.0-linux-x64.tar.gz](https://github.com/gptme/gptme/releases/download/v0.38.0/gptme-server-bin-0.38.0-linux-x64.tar.gz) | 68.0 MiB | `native/unknown` |
-| [gptme-server-bin-0.38.0-macos-arm64.tar.gz](https://github.com/gptme/gptme/releases/download/v0.38.0/gptme-server-bin-0.38.0-macos-arm64.tar.gz) | 56.9 MiB | `native/darwin/arm64` |
-| [gptme_0.38.0_aarch64.app.tar.gz](https://github.com/gptme/gptme/releases/download/v0.38.0/gptme_0.38.0_aarch64.app.tar.gz) | 63.8 MiB | `native/linux/arm64` |
-| [gptme_0.38.0_aarch64.app.tar.gz.sig](https://github.com/gptme/gptme/releases/download/v0.38.0/gptme_0.38.0_aarch64.app.tar.gz.sig) | 424 B | `other` |
-| [gptme_0.38.0_aarch64.dmg](https://github.com/gptme/gptme/releases/download/v0.38.0/gptme_0.38.0_aarch64.dmg) | 65.1 MiB | `other` |
-| [gptme_0.38.0_amd64.AppImage](https://github.com/gptme/gptme/releases/download/v0.38.0/gptme_0.38.0_amd64.AppImage) | 150.2 MiB | `other` |
-| [gptme_0.38.0_amd64.AppImage.sig](https://github.com/gptme/gptme/releases/download/v0.38.0/gptme_0.38.0_amd64.AppImage.sig) | 436 B | `other` |
-| [gptme_0.38.0_amd64.deb](https://github.com/gptme/gptme/releases/download/v0.38.0/gptme_0.38.0_amd64.deb) | 75.7 MiB | `runtime/deb/amd64` |
-| [gptme_0.38.0_amd64.deb.sig](https://github.com/gptme/gptme/releases/download/v0.38.0/gptme_0.38.0_amd64.deb.sig) | 432 B | `other` |
-| [gptme_0.38.0_universal.aab](https://github.com/gptme/gptme/releases/download/v0.38.0/gptme_0.38.0_universal.aab) | 21.3 MiB | `other` |
-| [gptme_0.38.0_universal.apk](https://github.com/gptme/gptme/releases/download/v0.38.0/gptme_0.38.0_universal.apk) | 48.6 MiB | `other` |
-| [gptme_0.38.0_x64-setup.exe](https://github.com/gptme/gptme/releases/download/v0.38.0/gptme_0.38.0_x64-setup.exe) | 62.7 MiB | `other` |
-| [gptme_0.38.0_x64-setup.exe.sig](https://github.com/gptme/gptme/releases/download/v0.38.0/gptme_0.38.0_x64-setup.exe.sig) | 436 B | `other` |
-| [gptme_acp-0.38.0-py3-none-any.whl](https://github.com/gptme/gptme/releases/download/v0.38.0/gptme_acp-0.38.0-py3-none-any.whl) | 2.1 KiB | `other` |
-| [gptme_acp-0.38.0.tar.gz](https://github.com/gptme/gptme/releases/download/v0.38.0/gptme_acp-0.38.0.tar.gz) | 2.2 KiB | `native/unknown` |
-| [latest.json](https://github.com/gptme/gptme/releases/download/v0.38.0/latest.json) | 4.6 KiB | `other` |
+| [gptme-0.39.0-1.x86_64.rpm](https://github.com/gptme/gptme/releases/download/v0.39.0/gptme-0.39.0-1.x86_64.rpm) | 75.9 MiB | `runtime/rpm/x86_64` |
+| [gptme-0.39.0-1.x86_64.rpm.sig](https://github.com/gptme/gptme/releases/download/v0.39.0/gptme-0.39.0-1.x86_64.rpm.sig) | 436 B | `other` |
+| [gptme-0.39.0-py3-none-any.whl](https://github.com/gptme/gptme/releases/download/v0.39.0/gptme-0.39.0-py3-none-any.whl) | 4.7 MiB | `other` |
+| [gptme-0.39.0.tar.gz](https://github.com/gptme/gptme/releases/download/v0.39.0/gptme-0.39.0.tar.gz) | 4.4 MiB | `native/unknown` |
+| [gptme-server-bin-0.39.0-linux-x64.tar.gz](https://github.com/gptme/gptme/releases/download/v0.39.0/gptme-server-bin-0.39.0-linux-x64.tar.gz) | 68.1 MiB | `native/unknown` |
+| [gptme-server-bin-0.39.0-macos-arm64.tar.gz](https://github.com/gptme/gptme/releases/download/v0.39.0/gptme-server-bin-0.39.0-macos-arm64.tar.gz) | 57.0 MiB | `native/darwin/arm64` |
+| [gptme_0.39.0_aarch64.app.tar.gz](https://github.com/gptme/gptme/releases/download/v0.39.0/gptme_0.39.0_aarch64.app.tar.gz) | 63.9 MiB | `native/linux/arm64` |
+| [gptme_0.39.0_aarch64.app.tar.gz.sig](https://github.com/gptme/gptme/releases/download/v0.39.0/gptme_0.39.0_aarch64.app.tar.gz.sig) | 424 B | `other` |
+| [gptme_0.39.0_aarch64.dmg](https://github.com/gptme/gptme/releases/download/v0.39.0/gptme_0.39.0_aarch64.dmg) | 65.2 MiB | `other` |
+| [gptme_0.39.0_amd64.AppImage](https://github.com/gptme/gptme/releases/download/v0.39.0/gptme_0.39.0_amd64.AppImage) | 150.3 MiB | `other` |
+| [gptme_0.39.0_amd64.AppImage.sig](https://github.com/gptme/gptme/releases/download/v0.39.0/gptme_0.39.0_amd64.AppImage.sig) | 436 B | `other` |
+| [gptme_0.39.0_amd64.deb](https://github.com/gptme/gptme/releases/download/v0.39.0/gptme_0.39.0_amd64.deb) | 75.9 MiB | `runtime/deb/amd64` |
+| [gptme_0.39.0_amd64.deb.sig](https://github.com/gptme/gptme/releases/download/v0.39.0/gptme_0.39.0_amd64.deb.sig) | 432 B | `other` |
+| [gptme_0.39.0_universal.aab](https://github.com/gptme/gptme/releases/download/v0.39.0/gptme_0.39.0_universal.aab) | 21.3 MiB | `other` |
+| [gptme_0.39.0_universal.apk](https://github.com/gptme/gptme/releases/download/v0.39.0/gptme_0.39.0_universal.apk) | 48.6 MiB | `other` |
+| [gptme_0.39.0_x64-setup.exe](https://github.com/gptme/gptme/releases/download/v0.39.0/gptme_0.39.0_x64-setup.exe) | 62.8 MiB | `other` |
+| [gptme_0.39.0_x64-setup.exe.sig](https://github.com/gptme/gptme/releases/download/v0.39.0/gptme_0.39.0_x64-setup.exe.sig) | 436 B | `other` |
+| [gptme_acp-0.39.0-py3-none-any.whl](https://github.com/gptme/gptme/releases/download/v0.39.0/gptme_acp-0.39.0-py3-none-any.whl) | 2.1 KiB | `other` |
+| [gptme_acp-0.39.0.tar.gz](https://github.com/gptme/gptme/releases/download/v0.39.0/gptme_acp-0.39.0.tar.gz) | 2.2 KiB | `native/unknown` |
+| [latest.json](https://github.com/gptme/gptme/releases/download/v0.39.0/latest.json) | 4.6 KiB | `other` |
 
 ## Improve this data
 
@@ -89,4 +89,4 @@ Install metadata for gptme lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T18:25:48Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T23:55:23Z._
