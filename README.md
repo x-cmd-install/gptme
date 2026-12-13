@@ -14,15 +14,15 @@ x install gptme
 
 ## Code insight
 
-Total: **711,078** lines of code across **2005** files in the top 5 languages.
+Total: **718,132** lines of code across **2018** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 573,134 | 33,113 | 101,580 | 1389 |
-| Tsx | 61,062 | 2,856 | 5,755 | 247 |
-| TypeScript | 32,749 | 4,482 | 3,729 | 221 |
+| Python | 579,481 | 33,390 | 102,539 | 1399 |
+| Tsx | 61,577 | 2,880 | 5,801 | 249 |
+| TypeScript | 32,853 | 4,499 | 3,740 | 222 |
 | Json | 21,779 | 0 | 5 | 29 |
-| ReStructuredText | 13,086 | 0 | 4,810 | 119 |
+| ReStructuredText | 13,174 | 0 | 4,822 | 119 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **711,078** lines of code across **2005** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.39.1.dev20261204` (2026-12-02)
-- **Last commit**: 2026-12-12
+- **Last commit**: 2026-12-13
 - **Assets in release**: 20
 
 ## Popularity
 
-- **Stars**: 4,510 · **Forks**: 505 · **Open issues**: 1,132 · **Contributors**: 78
+- **Stars**: 4,510 · **Forks**: 509 · **Open issues**: 1,180 · **Contributors**: 78
 
 ## Totals (cumulative)
 
-- **Releases**: 151 · **Merged PRs**: 4427 · **Open PRs**: 66 · **Closed issues**: 1055 · **Open issues**: 77 · **Commits**: 6129
+- **Releases**: 151 · **Merged PRs**: 4471 · **Open PRs**: 91 · **Closed issues**: 1082 · **Open issues**: 98 · **Commits**: 6173
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 9 | 809 | 66 | 246 | 76 | 822 |
-| last60d | 2026-10-13 | 19 | 1245 | 66 | 370 | 77 | 1277 |
-| 90d | 2026-09-13 | 27 | 1608 | 66 | 407 | 77 | 1626 |
-| last180d | 2026-06-15 | 51 | 2323 | 66 | 528 | 77 | 2338 |
-| 360d | 2025-12-17 | 85 | 3907 | 66 | 756 | 77 | 3996 |
-| last720d | 2024-12-22 | 94 | 4277 | 66 | 901 | 77 | 5061 |
+| 30d | 2026-11-13 | 8 | 830 | 91 | 262 | 97 | 759 |
+| last60d | 2026-10-14 | 19 | 1219 | 91 | 391 | 98 | 1158 |
+| 90d | 2026-09-14 | 27 | 1645 | 91 | 434 | 98 | 1606 |
+| last180d | 2026-06-16 | 51 | 2353 | 91 | 553 | 98 | 2330 |
+| 360d | 2025-12-18 | 85 | 3946 | 91 | 778 | 98 | 4016 |
+| last720d | 2024-12-23 | 94 | 4321 | 91 | 928 | 98 | 5102 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for gptme lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:47:38Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:49:09Z._
