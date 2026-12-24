@@ -14,15 +14,15 @@ x install gptme
 
 ## 代码洞察
 
-合计: **781,318** 行代码（覆盖前 5 种语言、共 **2276** 个文件）。
+合计: **790,049** 行代码（覆盖前 5 种语言、共 **2295** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Python | 624,413 | 36,141 | 110,154 | 1573 |
-| Tsx | 69,970 | 3,486 | 6,530 | 274 |
-| TypeScript | 41,509 | 5,539 | 4,536 | 276 |
+| Python | 632,480 | 36,792 | 111,507 | 1591 |
+| Tsx | 70,527 | 3,552 | 6,577 | 275 |
+| TypeScript | 41,593 | 5,559 | 4,548 | 276 |
 | Json | 22,421 | 0 | 5 | 32 |
-| ReStructuredText | 13,565 | 0 | 4,905 | 121 |
+| ReStructuredText | 13,587 | 0 | 4,910 | 121 |
 
 ## 源代码
 
@@ -32,53 +32,52 @@ x install gptme
 
 ## 发布
 
-- **最新版本**: `v0.39.1.dev20261221` (2026-12-02)
-- **最近提交**: 2026-12-23
-- **Release 含资产**: 20 个
+- **最新版本**: `v0.40.0` (2026-12-24)
+- **最近提交**: 2026-12-24
+- **Release 含资产**: 19 个
 
 ## 流行度
 
-- **Star**: 4,513 · **Fork**: 527 · **开放 issue**: 1,311 · **贡献者**: 86
+- **Star**: 4,516 · **Fork**: 532 · **开放 issue**: 1,350 · **贡献者**: 90
 
 ## 累计统计
 
-- **发布数**: 154 · **已合并 PR**: 4770 · **开放 PR**: 113 · **已关闭 issue**: 1208 · **开放 issue**: 103 · **提交数**: 6558
+- **发布数**: 155 · **已合并 PR**: 4846 · **开放 PR**: 130 · **已关闭 issue**: 1243 · **开放 issue**: 107 · **提交数**: 6634
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 9 | 979 | 112 | 362 | 101 | 915 |
-| last60d | 2026-10-24 | 17 | 1411 | 113 | 504 | 103 | 1420 |
-| 90d | 2026-09-24 | 26 | 1852 | 113 | 548 | 103 | 1870 |
-| last180d | 2026-06-26 | 52 | 2602 | 113 | 671 | 103 | 2613 |
-| 360d | 2025-12-28 | 88 | 4213 | 113 | 892 | 103 | 4279 |
-| last720d | 2025-01-02 | 97 | 4617 | 113 | 1052 | 103 | 5485 |
+| 30d | 2026-11-24 | 9 | 958 | 127 | 365 | 101 | 991 |
+| last60d | 2026-10-25 | 18 | 1486 | 130 | 539 | 107 | 1496 |
+| 90d | 2026-09-25 | 26 | 1920 | 130 | 583 | 107 | 1946 |
+| last180d | 2026-06-27 | 53 | 2677 | 130 | 706 | 107 | 2689 |
+| 360d | 2025-12-29 | 89 | 4289 | 130 | 927 | 107 | 4355 |
+| last720d | 2025-01-03 | 98 | 4693 | 130 | 1087 | 107 | 5561 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [gptme-0.39.0-1.x86_64.rpm](https://github.com/gptme/gptme/releases/download/v0.39.0/gptme-0.39.0-1.x86_64.rpm) | 75.9 MiB | `runtime/rpm/x86_64` |
-| [gptme-0.39.0-1.x86_64.rpm.sig](https://github.com/gptme/gptme/releases/download/v0.39.0/gptme-0.39.0-1.x86_64.rpm.sig) | 436 B | `other` |
-| [gptme-0.39.0-py3-none-any.whl](https://github.com/gptme/gptme/releases/download/v0.39.0/gptme-0.39.0-py3-none-any.whl) | 4.7 MiB | `other` |
-| [gptme-0.39.0.tar.gz](https://github.com/gptme/gptme/releases/download/v0.39.0/gptme-0.39.0.tar.gz) | 4.4 MiB | `native/unknown` |
-| [gptme-server-bin-0.39.0-linux-x64.tar.gz](https://github.com/gptme/gptme/releases/download/v0.39.0/gptme-server-bin-0.39.0-linux-x64.tar.gz) | 68.1 MiB | `native/unknown` |
-| [gptme-server-bin-0.39.0-macos-arm64.tar.gz](https://github.com/gptme/gptme/releases/download/v0.39.0/gptme-server-bin-0.39.0-macos-arm64.tar.gz) | 57.0 MiB | `native/darwin/arm64` |
-| [gptme_0.39.0_aarch64.app.tar.gz](https://github.com/gptme/gptme/releases/download/v0.39.0/gptme_0.39.0_aarch64.app.tar.gz) | 63.9 MiB | `native/linux/arm64` |
-| [gptme_0.39.0_aarch64.app.tar.gz.sig](https://github.com/gptme/gptme/releases/download/v0.39.0/gptme_0.39.0_aarch64.app.tar.gz.sig) | 424 B | `other` |
-| [gptme_0.39.0_aarch64.dmg](https://github.com/gptme/gptme/releases/download/v0.39.0/gptme_0.39.0_aarch64.dmg) | 65.2 MiB | `other` |
-| [gptme_0.39.0_amd64.AppImage](https://github.com/gptme/gptme/releases/download/v0.39.0/gptme_0.39.0_amd64.AppImage) | 150.3 MiB | `other` |
-| [gptme_0.39.0_amd64.AppImage.sig](https://github.com/gptme/gptme/releases/download/v0.39.0/gptme_0.39.0_amd64.AppImage.sig) | 436 B | `other` |
-| [gptme_0.39.0_amd64.deb](https://github.com/gptme/gptme/releases/download/v0.39.0/gptme_0.39.0_amd64.deb) | 75.9 MiB | `runtime/deb/amd64` |
-| [gptme_0.39.0_amd64.deb.sig](https://github.com/gptme/gptme/releases/download/v0.39.0/gptme_0.39.0_amd64.deb.sig) | 432 B | `other` |
-| [gptme_0.39.0_universal.aab](https://github.com/gptme/gptme/releases/download/v0.39.0/gptme_0.39.0_universal.aab) | 21.3 MiB | `other` |
-| [gptme_0.39.0_universal.apk](https://github.com/gptme/gptme/releases/download/v0.39.0/gptme_0.39.0_universal.apk) | 48.6 MiB | `other` |
-| [gptme_0.39.0_x64-setup.exe](https://github.com/gptme/gptme/releases/download/v0.39.0/gptme_0.39.0_x64-setup.exe) | 62.8 MiB | `other` |
-| [gptme_0.39.0_x64-setup.exe.sig](https://github.com/gptme/gptme/releases/download/v0.39.0/gptme_0.39.0_x64-setup.exe.sig) | 436 B | `other` |
-| [gptme_acp-0.39.0-py3-none-any.whl](https://github.com/gptme/gptme/releases/download/v0.39.0/gptme_acp-0.39.0-py3-none-any.whl) | 2.1 KiB | `other` |
-| [gptme_acp-0.39.0.tar.gz](https://github.com/gptme/gptme/releases/download/v0.39.0/gptme_acp-0.39.0.tar.gz) | 2.2 KiB | `native/unknown` |
-| [latest.json](https://github.com/gptme/gptme/releases/download/v0.39.0/latest.json) | 4.6 KiB | `other` |
+| [gptme-0.40.0-1.x86_64.rpm](https://github.com/gptme/gptme/releases/download/v0.40.0/gptme-0.40.0-1.x86_64.rpm) | 78.3 MiB | `runtime/rpm/x86_64` |
+| [gptme-0.40.0-1.x86_64.rpm.sig](https://github.com/gptme/gptme/releases/download/v0.40.0/gptme-0.40.0-1.x86_64.rpm.sig) | 436 B | `other` |
+| [gptme-0.40.0-py3-none-any.whl](https://github.com/gptme/gptme/releases/download/v0.40.0/gptme-0.40.0-py3-none-any.whl) | 4.9 MiB | `other` |
+| [gptme-0.40.0.tar.gz](https://github.com/gptme/gptme/releases/download/v0.40.0/gptme-0.40.0.tar.gz) | 4.6 MiB | `native/unknown` |
+| [gptme-server-bin-0.40.0-linux-x64.tar.gz](https://github.com/gptme/gptme/releases/download/v0.40.0/gptme-server-bin-0.40.0-linux-x64.tar.gz) | 70.5 MiB | `native/unknown` |
+| [gptme_0.40.0_aarch64.app.tar.gz](https://github.com/gptme/gptme/releases/download/v0.40.0/gptme_0.40.0_aarch64.app.tar.gz) | 66.3 MiB | `native/linux/arm64` |
+| [gptme_0.40.0_aarch64.app.tar.gz.sig](https://github.com/gptme/gptme/releases/download/v0.40.0/gptme_0.40.0_aarch64.app.tar.gz.sig) | 424 B | `other` |
+| [gptme_0.40.0_aarch64.dmg](https://github.com/gptme/gptme/releases/download/v0.40.0/gptme_0.40.0_aarch64.dmg) | 67.6 MiB | `other` |
+| [gptme_0.40.0_amd64.AppImage](https://github.com/gptme/gptme/releases/download/v0.40.0/gptme_0.40.0_amd64.AppImage) | 152.7 MiB | `other` |
+| [gptme_0.40.0_amd64.AppImage.sig](https://github.com/gptme/gptme/releases/download/v0.40.0/gptme_0.40.0_amd64.AppImage.sig) | 436 B | `other` |
+| [gptme_0.40.0_amd64.deb](https://github.com/gptme/gptme/releases/download/v0.40.0/gptme_0.40.0_amd64.deb) | 78.3 MiB | `runtime/deb/amd64` |
+| [gptme_0.40.0_amd64.deb.sig](https://github.com/gptme/gptme/releases/download/v0.40.0/gptme_0.40.0_amd64.deb.sig) | 432 B | `other` |
+| [gptme_0.40.0_universal.aab](https://github.com/gptme/gptme/releases/download/v0.40.0/gptme_0.40.0_universal.aab) | 21.0 MiB | `other` |
+| [gptme_0.40.0_universal.apk](https://github.com/gptme/gptme/releases/download/v0.40.0/gptme_0.40.0_universal.apk) | 48.3 MiB | `other` |
+| [gptme_0.40.0_x64-setup.exe](https://github.com/gptme/gptme/releases/download/v0.40.0/gptme_0.40.0_x64-setup.exe) | 65.2 MiB | `other` |
+| [gptme_0.40.0_x64-setup.exe.sig](https://github.com/gptme/gptme/releases/download/v0.40.0/gptme_0.40.0_x64-setup.exe.sig) | 436 B | `other` |
+| [gptme_acp-0.40.0-py3-none-any.whl](https://github.com/gptme/gptme/releases/download/v0.40.0/gptme_acp-0.40.0-py3-none-any.whl) | 2.1 KiB | `other` |
+| [gptme_acp-0.40.0.tar.gz](https://github.com/gptme/gptme/releases/download/v0.40.0/gptme_acp-0.40.0.tar.gz) | 2.1 KiB | `native/unknown` |
+| [latest.json](https://github.com/gptme/gptme/releases/download/v0.40.0/latest.json) | 4.6 KiB | `other` |
 
 ## 改进这些数据
 
@@ -89,4 +88,4 @@ gptme 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261223.yml` · 2026-12-23T06:30:58Z._
+_数据快照: `data/card/261224.yml` · 2026-12-24T06:35:21Z._
