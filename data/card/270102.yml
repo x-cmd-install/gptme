@@ -1,0 +1,229 @@
+about:
+  description: "Your agent in your terminal, equipped with local tools: writes code, uses the terminal, browses the web. Make your own persistent autonomous agent on top!"
+  license: MIT
+  homepage: https://gptme.org/
+  head: e4fff54
+  archived: false
+  latestVersion: "v0.41.4.dev20261231"
+  latestRelease: "v0.41.3"
+  latestPrerelease: "v0.41.4.dev20261231"
+  collectedAt: 2027-01-02T06:55:52Z
+timeline:
+  created: 2023-03-24
+  lastCommit: 2027-01-02
+  lastVersion: 2026-12-31
+  lastRelease: 2026-12-31
+  lastPrerelease: 2026-12-31
+popularity:
+  star: 4605
+  watcher: 38
+  fork: 594
+  release: 164
+  contributor: 144
+  pullRequest: 6491
+  issue: 1629
+language:
+  Python: 35079527
+  TypeScript: 5852004
+  JavaScript: 125932
+  Rust: 125021
+  Shell: 70909
+  HTML: 30532
+  CSS: 29628
+  Makefile: 22455
+  Kotlin: 6681
+  Dockerfile: 3815
+totalBytes: 41346504
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 14
+    mergedPR: 1670
+    openPR: 66
+    closedIssue: 611
+    openIssue: 43
+    commit: 1688
+  last60d:
+    since: 2026-11-03
+    release: 24
+    mergedPR: 2219
+    openPR: 66
+    closedIssue: 788
+    openIssue: 47
+    commit: 2242
+  last90d:
+    since: 2026-10-04
+    release: 33
+    mergedPR: 2649
+    openPR: 66
+    closedIssue: 911
+    openIssue: 48
+    commit: 2702
+  last180d:
+    since: 2026-07-06
+    release: 61
+    mergedPR: 3453
+    openPR: 66
+    closedIssue: 1035
+    openIssue: 48
+    commit: 3477
+  last360d:
+    since: 2026-01-07
+    release: 98
+    mergedPR: 5147
+    openPR: 66
+    closedIssue: 1254
+    openIssue: 48
+    commit: 5237
+  last720d:
+    since: 2025-01-12
+    release: 100
+    mergedPR: 5582
+    openPR: 66
+    closedIssue: 1421
+    openIssue: 48
+    commit: 6437
+total:
+  release: 164
+  mergedPR: 5748
+  openPR: 66
+  closedIssue: 1581
+  openIssue: 48
+  commit: 7535
+---
+path: /home/runner/.x-repo/github.com/gptme/gptme
+collectedAt: 2027-01-02T06:56:50Z
+loc:
+  Python:
+    code: 764095
+    comments: 43018
+    blanks: 133658
+    files: 1961
+  Tsx:
+    code: 81325
+    comments: 4143
+    blanks: 7570
+    files: 318
+  TypeScript:
+    code: 49011
+    comments: 6405
+    blanks: 5303
+    files: 334
+  Json:
+    code: 22727
+    comments: 0
+    blanks: 5
+    files: 33
+  ReStructuredText:
+    code: 14505
+    comments: 0
+    blanks: 5151
+    files: 122
+  JavaScript:
+    code: 2881
+    comments: 710
+    blanks: 232
+    files: 16
+  Rust:
+    code: 2624
+    comments: 268
+    blanks: 217
+    files: 9
+  Sh:
+    code: 1343
+    comments: 450
+    blanks: 250
+    files: 30
+  Css:
+    code: 996
+    comments: 179
+    blanks: 183
+    files: 7
+  Toml:
+    code: 471
+    comments: 99
+    blanks: 75
+    files: 7
+  Html:
+    code: 423
+    comments: 28
+    blanks: 20
+    files: 9
+  Makefile:
+    code: 387
+    comments: 43
+    blanks: 92
+    files: 3
+  Xml:
+    code: 284
+    comments: 8
+    blanks: 6
+    files: 11
+  Kotlin:
+    code: 259
+    comments: 6
+    blanks: 30
+    files: 6
+  Yaml:
+    code: 187
+    comments: 58
+    blanks: 23
+    files: 3
+  Svg:
+    code: 151
+    comments: 0
+    blanks: 9
+    files: 8
+  RPMSpecfile:
+    code: 119
+    comments: 25
+    blanks: 11
+    files: 1
+  Batch:
+    code: 94
+    comments: 1
+    blanks: 29
+    files: 2
+  Dockerfile:
+    code: 57
+    comments: 21
+    blanks: 18
+    files: 1
+  Fish:
+    code: 48
+    comments: 16
+    blanks: 16
+    files: 1
+  Prolog:
+    code: 18
+    comments: 0
+    blanks: 3
+    files: 1
+  Bash:
+    code: 12
+    comments: 4
+    blanks: 4
+    files: 1
+  Ini:
+    code: 11
+    comments: 7
+    blanks: 1
+    files: 1
+  Markdown:
+    code: 0
+    comments: 13812
+    blanks: 3243
+    files: 118
+  Text:
+    code: 0
+    comments: 304
+    blanks: 52
+    files: 8
+total:
+  code: 943412
+  comments: 70144
+  blanks: 156474
+  files: 3011
+---
+
+---
